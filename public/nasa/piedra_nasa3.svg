@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gn3" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2a3258"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="16" ry="16" fill="url(#gn3)" stroke="#1a2438" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="10" ry="10" fill="none" stroke="#4060a8" stroke-width="1.5" opacity="0.5"/>
+  <!-- Transbordador espacial simplificado -->
+  <path d="M38 75 L38 45 Q60 28 82 45 L82 75 L72 78 L60 80 L48 78 Z" fill="#4868a8" opacity="0.4"/>
+  <!-- Ala delta -->
+  <path d="M38 68 L20 80 L38 75" fill="#3858a0" opacity="0.4"/>
+  <path d="M82 68 L100 80 L82 75" fill="#3858a0" opacity="0.4"/>
+  <!-- Ventanas de cabina -->
+  <ellipse cx="52" cy="50" rx="6" ry="5" fill="#80c0e0" opacity="0.5"/>
+  <ellipse cx="68" cy="50" rx="6" ry="5" fill="#80c0e0" opacity="0.5"/>
+</svg>

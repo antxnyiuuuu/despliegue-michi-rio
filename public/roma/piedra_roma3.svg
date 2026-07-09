@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gr3" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#baa888"/>
+      <stop offset="100%" stop-color="#745840"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="8" ry="8" fill="url(#gr3)" stroke="#5a3c1a" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="5" ry="5" fill="none" stroke="#cdb898" stroke-width="2" opacity="0.6"/>
+  <!-- Arco de triunfo -->
+  <path d="M25 92 L25 55 Q60 30 95 55 L95 92" fill="none" stroke="#c0a070" stroke-width="2.5" opacity="0.65"/>
+  <line x1="25" y1="75" x2="95" y2="75" stroke="#c0a070" stroke-width="1.5" opacity="0.4"/>
+  <!-- Dovelas del arco -->
+  <path d="M40 58 Q60 40 80 58" fill="none" stroke="#a08050" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+</svg>

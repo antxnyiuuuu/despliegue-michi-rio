@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="g3" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#a86540"/>
+      <stop offset="100%" stop-color="#5c2e0a"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="12" ry="12" fill="url(#g3)" stroke="#3d1e08" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="8" ry="8" fill="none" stroke="#c47840" stroke-width="1.5" opacity="0.5"/>
+  <!-- Patrón de azulejo talavera simplificado -->
+  <rect x="28" y="34" width="26" height="26" rx="3" fill="none" stroke="#d4956a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="66" y="34" width="26" height="26" rx="3" fill="none" stroke="#d4956a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="28" y="64" width="26" height="26" rx="3" fill="none" stroke="#d4956a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="66" y="64" width="26" height="26" rx="3" fill="none" stroke="#d4956a" stroke-width="1.5" opacity="0.6"/>
+  <!-- Cruz en cada azulejo -->
+  <line x1="41" y1="34" x2="41" y2="60" stroke="#c47840" stroke-width="1" opacity="0.5"/>
+  <line x1="28" y1="47" x2="54" y2="47" stroke="#c47840" stroke-width="1" opacity="0.5"/>
+</svg>

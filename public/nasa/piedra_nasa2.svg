@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gn2" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#283050"/>
+      <stop offset="100%" stop-color="#080e1c"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="16" ry="16" fill="url(#gn2)" stroke="#1a2438" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="10" ry="10" fill="none" stroke="#3858a0" stroke-width="1.5" opacity="0.5"/>
+  <!-- Planeta con anillo -->
+  <circle cx="60" cy="58" r="22" fill="#3a4870" opacity="0.5"/>
+  <ellipse cx="60" cy="58" rx="34" ry="10" fill="none" stroke="#6080c0" stroke-width="2" opacity="0.55"/>
+  <!-- Satélite pequeño -->
+  <rect x="82" y="30" width="14" height="6" rx="2" fill="#7090c8" opacity="0.5"/>
+  <line x1="89" y1="30" x2="89" y2="26" stroke="#7090c8" stroke-width="1.5" opacity="0.5"/>
+  <!-- Estrellas -->
+  <circle cx="22" cy="30" r="1.5" fill="#a0c0ff" opacity="0.7"/>
+  <circle cx="100" cy="88" r="1.5" fill="#a0c0ff" opacity="0.7"/>
+  <circle cx="18" cy="85" r="1" fill="#a0c0ff" opacity="0.6"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gvr4" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#d0c0a0"/>
+      <stop offset="100%" stop-color="#8a7050"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="8" ry="8" fill="url(#gvr4)" stroke="#5a4a28" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="5" ry="5" fill="none" stroke="#e4d4b0" stroke-width="2" opacity="0.6"/>
+  <!-- Mosaico romano -->
+  <rect x="24" y="30" width="20" height="20" rx="2" fill="#c0a870" opacity="0.35"/>
+  <rect x="50" y="30" width="20" height="20" rx="2" fill="#a89060" opacity="0.35"/>
+  <rect x="76" y="30" width="20" height="20" rx="2" fill="#c0a870" opacity="0.35"/>
+  <rect x="24" y="56" width="20" height="20" rx="2" fill="#a89060" opacity="0.35"/>
+  <rect x="50" y="56" width="20" height="20" rx="2" fill="#c0a870" opacity="0.35"/>
+  <rect x="76" y="56" width="20" height="20" rx="2" fill="#a89060" opacity="0.35"/>
+  <rect x="24" y="80" width="20" height="10" rx="2" fill="#c0a870" opacity="0.35"/>
+  <rect x="50" y="80" width="20" height="10" rx="2" fill="#a89060" opacity="0.35"/>
+  <rect x="76" y="80" width="20" height="10" rx="2" fill="#c0a870" opacity="0.35"/>
+</svg>

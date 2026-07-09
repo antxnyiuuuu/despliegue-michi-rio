@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gm1" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#703898"/>
+      <stop offset="100%" stop-color="#200838"/>
+    </radialGradient>
+  </defs>
+  <!-- Piedra cristal oscuro forma irregular -->
+  <ellipse cx="60" cy="60" rx="52" ry="46" fill="url(#gm1)" stroke="#4818a0" stroke-width="3"/>
+  <ellipse cx="60" cy="60" rx="44" ry="38" fill="none" stroke="#a060e0" stroke-width="1.5" opacity="0.5"/>
+  <!-- Signo de interrogación enorme -->
+  <path d="M60 42 Q72 38 72 50 Q72 60 60 64 L60 70" fill="none" stroke="#c080f8" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="60" cy="78" r="3.5" fill="#c080f8" opacity="0.7"/>
+  <!-- Partículas -->
+  <circle cx="24" cy="38" r="2" fill="#e0b0ff" opacity="0.6"/>
+  <circle cx="96" cy="30" r="1.5" fill="#e0b0ff" opacity="0.5"/>
+  <circle cx="18" cy="72" r="1.5" fill="#e0b0ff" opacity="0.5"/>
+  <circle cx="100" cy="82" r="2" fill="#e0b0ff" opacity="0.6"/>
+  <circle cx="30" cy="92" r="1" fill="#e0b0ff" opacity="0.5"/>
+  <circle cx="92" cy="94" r="1" fill="#e0b0ff" opacity="0.5"/>
+</svg>

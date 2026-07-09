@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gq3" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#708858"/>
+      <stop offset="100%" stop-color="#304824"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="10" ry="10" fill="url(#gq3)" stroke="#1e3014" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="7" ry="7" fill="none" stroke="#90b070" stroke-width="1.5" opacity="0.5"/>
+  <!-- Mariposa morpho (biodiversidad ecuatoriana) -->
+  <path d="M60 55 Q40 30 24 42 Q32 62 60 60" fill="#4870a0" opacity="0.4"/>
+  <path d="M60 55 Q80 30 96 42 Q88 62 60 60" fill="#4870a0" opacity="0.4"/>
+  <path d="M60 60 Q42 68 30 82 Q44 76 60 65" fill="#3a60a0" opacity="0.35"/>
+  <path d="M60 60 Q78 68 90 82 Q76 76 60 65" fill="#3a60a0" opacity="0.35"/>
+  <!-- Cuerpo -->
+  <line x1="60" y1="42" x2="60" y2="78" stroke="#205828" stroke-width="2.5" opacity="0.5"/>
+</svg>

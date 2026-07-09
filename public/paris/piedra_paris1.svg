@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gp1" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#8090a0"/>
+      <stop offset="100%" stop-color="#3a4a5a"/>
+    </radialGradient>
+  </defs>
+  <!-- Piedra parisina gris azulada -->
+  <rect x="8" y="14" width="104" height="92" rx="10" ry="10" fill="url(#gp1)" stroke="#2a3a4a" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="6" ry="6" fill="none" stroke="#a0b0c0" stroke-width="1.5" opacity="0.5"/>
+  <!-- Torre Eiffel simplificada -->
+  <path d="M60 28 L50 92 L56 92 L58 65 L62 65 L64 92 L70 92 Z" fill="#b0c0d0" opacity="0.4"/>
+  <line x1="52" y1="55" x2="68" y2="55" stroke="#b0c0d0" stroke-width="2" opacity="0.5"/>
+  <line x1="50" y1="70" x2="70" y2="70" stroke="#b0c0d0" stroke-width="2" opacity="0.5"/>
+  <!-- Flor de lis pequeña arriba -->
+  <path d="M60 24 Q57 28 60 32 Q63 28 60 24z" fill="#c0d0e0" opacity="0.6"/>
+</svg>

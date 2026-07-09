@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gp2" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#90a0b0"/>
+      <stop offset="100%" stop-color="#445566"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="10" ry="10" fill="url(#gp2)" stroke="#2a3a4a" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="6" ry="6" fill="none" stroke="#b0c0d0" stroke-width="1.5" opacity="0.5"/>
+  <!-- Ventana estilo haussmann -->
+  <rect x="35" y="35" width="20" height="28" rx="10" fill="none" stroke="#c0d0e0" stroke-width="2" opacity="0.6"/>
+  <rect x="65" y="35" width="20" height="28" rx="10" fill="none" stroke="#c0d0e0" stroke-width="2" opacity="0.6"/>
+  <rect x="50" y="70" width="20" height="22" rx="8" fill="none" stroke="#c0d0e0" stroke-width="2" opacity="0.6"/>
+  <!-- Moldura -->
+  <line x1="20" y1="68" x2="100" y2="68" stroke="#a0b8c8" stroke-width="1.5" opacity="0.4"/>
+</svg>

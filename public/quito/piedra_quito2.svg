@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gq2" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#5c7848"/>
+      <stop offset="100%" stop-color="#2a3c1c"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="10" ry="10" fill="url(#gq2)" stroke="#1e3014" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="7" ry="7" fill="none" stroke="#80a058" stroke-width="1.5" opacity="0.5"/>
+  <!-- Cruz de Quito / iglesia barroca -->
+  <rect x="50" y="28" width="20" height="64" rx="2" fill="#3a5028" opacity="0.35"/>
+  <rect x="32" y="55" width="56" height="16" rx="2" fill="#3a5028" opacity="0.35"/>
+  <path d="M50 28 Q60 18 70 28" fill="#507038" opacity="0.5"/>
+  <!-- Decorado barroco -->
+  <circle cx="60" cy="38" r="6" fill="none" stroke="#a0c880" stroke-width="1.5" opacity="0.5"/>
+</svg>

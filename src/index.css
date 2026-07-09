@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Paleta Ocean ── */
+  --color-ocean-50: #e0f7fa;
+  --color-ocean-100: #b2ebf2;
+  --color-ocean-200: #80deea;
+  --color-ocean-300: #4dd0e1;
+  --color-ocean-400: #26c6da;
+  --color-ocean-500: #00bcd4;
+  --color-ocean-600: #00acc1;
+  --color-ocean-700: #0097a7;
+  --color-ocean-800: #00838f;
+  --color-ocean-900: #006064;
+
+  /* ── Acentos Michi ── */
+  --color-michi-gold: #f59e0b;
+  --color-michi-gold-light: #fbbf24;
+  --color-michi-rose: #f43f5e;
+  --color-michi-emerald: #10b981;
+
+  /* ── Tipografía ── */
+  --font-display: 'Baloo 2', cursive;
+  --font-body: 'Nunito', system-ui, sans-serif;
+}
+
+:root {
+  color: var(--color-ocean-900);
+  background-color: var(--color-ocean-50);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ── Animaciones ── */
+.cat-bob {
+  animation: cat-bob 1.8s ease-in-out infinite;
+}
+
+@keyframes cat-bob {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1deg);
+  }
+}
+
+.float-soft {
+  animation: float-soft 4s ease-in-out infinite;
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.cat-jump {
+  animation: cat-jump 0.45s ease-out;
+}
+
+@keyframes cat-jump {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  35% {
+    transform: translateY(-40px) scale(1.05);
+  }
+  65% {
+    transform: translateY(-30px) scale(1.02);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="ge1" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#d4b060"/>
+      <stop offset="100%" stop-color="#8a6020"/>
+    </radialGradient>
+  </defs>
+  <!-- Piedra arenisca egipcia -->
+  <rect x="8" y="14" width="104" height="92" rx="6" ry="6" fill="url(#ge1)" stroke="#5a3a00" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="4" ry="4" fill="none" stroke="#e8cc80" stroke-width="1.5" opacity="0.5"/>
+  <!-- Jeroglífico ojo de Horus -->
+  <ellipse cx="60" cy="55" rx="18" ry="12" fill="none" stroke="#c8a050" stroke-width="2" opacity="0.65"/>
+  <circle cx="60" cy="55" r="5" fill="#c8a050" opacity="0.5"/>
+  <!-- Líneas decorativas -->
+  <line x1="40" y1="78" x2="80" y2="78" stroke="#c8a050" stroke-width="1.5" opacity="0.4"/>
+  <line x1="44" y1="82" x2="76" y2="82" stroke="#c8a050" stroke-width="1" opacity="0.3"/>
+</svg>

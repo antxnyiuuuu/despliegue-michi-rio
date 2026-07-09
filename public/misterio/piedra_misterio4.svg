@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gm4" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#6040a0"/>
+      <stop offset="100%" stop-color="#180828"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="60" cy="60" rx="52" ry="46" fill="url(#gm4)" stroke="#4020a0" stroke-width="3"/>
+  <ellipse cx="60" cy="60" rx="44" ry="38" fill="none" stroke="#9060e0" stroke-width="1.5" opacity="0.5"/>
+  <!-- Ojo que todo lo ve -->
+  <ellipse cx="60" cy="60" rx="20" ry="14" fill="none" stroke="#c090ff" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="60" cy="60" r="6" fill="#a060e8" opacity="0.5"/>
+  <!-- Rayos de luz -->
+  <line x1="60" y1="40" x2="60" y2="28" stroke="#c090ff" stroke-width="1" opacity="0.4"/>
+  <line x1="78" y1="46" x2="88" y2="36" stroke="#c090ff" stroke-width="1" opacity="0.4"/>
+  <line x1="80" y1="60" x2="94" y2="60" stroke="#c090ff" stroke-width="1" opacity="0.4"/>
+  <line x1="42" y1="46" x2="32" y2="36" stroke="#c090ff" stroke-width="1" opacity="0.4"/>
+  <line x1="40" y1="60" x2="26" y2="60" stroke="#c090ff" stroke-width="1" opacity="0.4"/>
+  <!-- Estrellas -->
+  <circle cx="30" cy="30" r="1.5" fill="#e0c0ff" opacity="0.6"/>
+  <circle cx="90" cy="88" r="1.5" fill="#e0c0ff" opacity="0.6"/>
+</svg>

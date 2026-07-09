@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="g1" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#b5734a"/>
+      <stop offset="100%" stop-color="#6b3a1f"/>
+    </radialGradient>
+  </defs>
+  <!-- Adoquín colonial cuadrado con bordes redondeados -->
+  <rect x="8" y="14" width="104" height="92" rx="12" ry="12" fill="url(#g1)" stroke="#3d1e08" stroke-width="3"/>
+  <!-- Detalles de piedra labrada -->
+  <rect x="16" y="22" width="88" height="76" rx="8" ry="8" fill="none" stroke="#d4956a" stroke-width="1.5" opacity="0.5"/>
+  <line x1="60" y1="22" x2="60" y2="98" stroke="#7a4422" stroke-width="1" opacity="0.4"/>
+  <line x1="16" y1="60" x2="104" y2="60" stroke="#7a4422" stroke-width="1" opacity="0.4"/>
+  <!-- Cruz decorativa colonial -->
+  <path d="M52 40 h16 v-6 h6 v6 h16 v8 h-16 v22 h-6 V48 H52z" fill="#c4753a" opacity="0.6"/>
+</svg>

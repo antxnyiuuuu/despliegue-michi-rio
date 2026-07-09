@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="g4" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#bf8c5a"/>
+      <stop offset="100%" stop-color="#6b3a1f"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="12" ry="12" fill="url(#g4)" stroke="#3d1e08" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="8" ry="8" fill="none" stroke="#daa060" stroke-width="1.5" opacity="0.5"/>
+  <!-- Torre/campanario simplificado -->
+  <rect x="46" y="28" width="28" height="62" rx="3" fill="#7a4422" opacity="0.35"/>
+  <path d="M46 38 Q60 26 74 38" fill="#8a5030" opacity="0.5"/>
+  <!-- Ventana -->
+  <rect x="52" y="54" width="16" height="20" rx="4" fill="none" stroke="#daa060" stroke-width="2" opacity="0.7"/>
+</svg>

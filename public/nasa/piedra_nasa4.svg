@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gn4" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#243050"/>
+      <stop offset="100%" stop-color="#080c1a"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="16" ry="16" fill="url(#gn4)" stroke="#1a2438" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="10" ry="10" fill="none" stroke="#3858a8" stroke-width="1.5" opacity="0.5"/>
+  <!-- Galaxia espiral -->
+  <circle cx="60" cy="60" r="6" fill="#8090c8" opacity="0.6"/>
+  <path d="M60 60 Q80 40 90 60 Q80 80 60 70 Q40 60 50 40 Q60 20 70 40" fill="none" stroke="#6878b8" stroke-width="2" opacity="0.5"/>
+  <!-- Estrellas -->
+  <circle cx="24" cy="30" r="2" fill="#c0d0ff" opacity="0.7"/>
+  <circle cx="96" cy="26" r="1.5" fill="#c0d0ff" opacity="0.6"/>
+  <circle cx="20" cy="82" r="1.5" fill="#c0d0ff" opacity="0.6"/>
+  <circle cx="100" cy="90" r="2" fill="#c0d0ff" opacity="0.7"/>
+  <circle cx="30" cy="92" r="1" fill="#c0d0ff" opacity="0.5"/>
+</svg>

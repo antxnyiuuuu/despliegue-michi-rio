@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gvr3" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ccc0a0"/>
+      <stop offset="100%" stop-color="#847848"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="8" ry="8" fill="url(#gvr3)" stroke="#5a4a28" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="5" ry="5" fill="none" stroke="#e0d0a8" stroke-width="2" opacity="0.6"/>
+  <!-- Acueducto -->
+  <rect x="18" y="78" width="84" height="12" rx="2" fill="#a09060" opacity="0.4"/>
+  <rect x="18" y="64" width="84" height="10" rx="2" fill="#a09060" opacity="0.35"/>
+  <!-- Arcos del acueducto inferior -->
+  <path d="M20 78 Q30 68 40 78" fill="none" stroke="#c0a870" stroke-width="2" opacity="0.5"/>
+  <path d="M40 78 Q50 68 60 78" fill="none" stroke="#c0a870" stroke-width="2" opacity="0.5"/>
+  <path d="M60 78 Q70 68 80 78" fill="none" stroke="#c0a870" stroke-width="2" opacity="0.5"/>
+  <path d="M80 78 Q90 68 100 78" fill="none" stroke="#c0a870" stroke-width="2" opacity="0.5"/>
+  <!-- Arcos superiores -->
+  <path d="M30 64 Q40 54 50 64" fill="none" stroke="#c0a870" stroke-width="1.5" opacity="0.45"/>
+  <path d="M55 64 Q65 54 75 64" fill="none" stroke="#c0a870" stroke-width="1.5" opacity="0.45"/>
+</svg>

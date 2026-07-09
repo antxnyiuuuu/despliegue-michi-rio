@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gr4" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#c4b090"/>
+      <stop offset="100%" stop-color="#7a5c3a"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="14" width="104" height="92" rx="8" ry="8" fill="url(#gr4)" stroke="#5a3c1a" stroke-width="3"/>
+  <rect x="16" y="22" width="88" height="76" rx="5" ry="5" fill="none" stroke="#d4b888" stroke-width="2" opacity="0.6"/>
+  <!-- Escudo romano -->
+  <ellipse cx="60" cy="60" rx="28" ry="34" fill="#8a6840" opacity="0.35"/>
+  <ellipse cx="60" cy="60" rx="22" ry="28" fill="none" stroke="#c4a060" stroke-width="2" opacity="0.5"/>
+  <!-- Águila imperial simplificada -->
+  <path d="M60 38 L55 50 L44 46 L52 56 L44 68 L60 60 L76 68 L68 56 L76 46 L65 50 Z" fill="#c4a060" opacity="0.4"/>
+</svg>

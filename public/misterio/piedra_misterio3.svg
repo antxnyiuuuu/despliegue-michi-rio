@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="gm3" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#5838a8"/>
+      <stop offset="100%" stop-color="#140620"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="60" cy="60" rx="52" ry="46" fill="url(#gm3)" stroke="#3818a0" stroke-width="3"/>
+  <ellipse cx="60" cy="60" rx="44" ry="38" fill="none" stroke="#8050d8" stroke-width="1.5" opacity="0.5"/>
+  <!-- Espiral mística -->
+  <path d="M60 60 Q68 52 68 44 Q68 36 60 36 Q48 36 44 48 Q40 60 48 70 Q56 80 72 78 Q88 76 88 60" fill="none" stroke="#b080f0" stroke-width="2" opacity="0.55"/>
+  <!-- Puntos cuánticos -->
+  <circle cx="60" cy="60" r="3" fill="#d0a0ff" opacity="0.7"/>
+  <circle cx="68" cy="44" r="2" fill="#d0a0ff" opacity="0.5"/>
+  <circle cx="44" cy="48" r="2" fill="#d0a0ff" opacity="0.5"/>
+  <circle cx="88" cy="60" r="2" fill="#d0a0ff" opacity="0.5"/>
+</svg>
